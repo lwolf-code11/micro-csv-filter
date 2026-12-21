@@ -1,0 +1,11 @@
+# lwolf-code11 local ignores (b8170d)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.mypy_cache/
+.ruff_cache/
